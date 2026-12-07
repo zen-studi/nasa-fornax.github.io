@@ -3,81 +3,106 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Security PoC - Subdomain Takeover</title>
+    <title>poc by zen0x</title>
+    <meta name="description" content="zen0x">
+    <meta name="keywords" content="zen0x">
+    <meta name="author" content="Balikpapan Sec Team [BST]">
+    <meta name="robots" content="index, follow">
+    <link rel="icon" href="https://files.catbox.moe/btyy90.png" type="image/png">
+    <meta property="og:title" content="poc by zen0x">
+    <meta property="og:description" content="zen0x">
+    <meta property="og:image" content="https://files.catbox.moe/btyy90.png">
+    <meta property="og:type" content="website">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="poc by zen0x">
+    <meta name="twitter:description" content="poc by zen0x">
+    <meta name="twitter:image" content="https://files.catbox.moe/btyy90.png">
+    
+    <!-- CSS External -->
+    <link rel="stylesheet" href="https://rawcdn.githack.com/nako48/shiraookaaaa/f37b3bb82ba199ac8df3a394d8652e56872935a9/style-css.css">
+    <link href='https://fonts.googleapis.com/css2?family=Bubblegum+Sans&display=swap' rel='stylesheet' type='text/css'>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code&display=swap" rel="stylesheet">
+    <link href='https://fonts.googleapis.com/css2?family=Aleo:ital@1&display=swap' rel='stylesheet' type='text/css'>
+    <link rel='stylesheet' href='https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@300&display=swap'>
+    
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #0f172a;
-            color: #e2e8f0;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-        .container {
-            background-color: #1e293b;
-            padding: 40px;
-            border-radius: 12px;
-            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
-            max-width: 600px;
-            text-align: center;
-            border-top: 5px solid #ef4444;
-        }
-        h1 {
-            color: #ef4444;
-            margin-bottom: 10px;
-            font-size: 28px;
+        * {
+            background-color: #000 !important;
+            border-color: #444 !important;
         }
         h2 {
-            color: #f8fafc;
-            font-size: 20px;
-            margin-bottom: 20px;
+            animation: blink 0.1s infinite;
         }
-        p {
-            line-height: 1.6;
-            color: #94a3b8;
-            margin-bottom: 15px;
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
         }
-        .highlight {
-            color: #38bdf8;
-            font-weight: bold;
+        .arttext {
+            font-size: 10px;
+            line-height: 10px;
             font-family: monospace;
-            background-color: #0f172a;
-            padding: 2px 6px;
-            border-radius: 4px;
-        }
-        .footer {
-            margin-top: 30px;
-            font-size: 14px;
-            color: #64748b;
-            border-top: 1px solid #334155;
-            padding-top: 15px;
+            color: #00ffcc;
+            white-space: pre;
         }
     </style>
 </head>
-<body>
-
-    <div class="container">
-        <h1>⚠️ Security Vulnerability</h1>
-        <h2>Subdomain Takeover Proof of Concept</h2>
-        
-        <p>This subdomain has been successfully claimed to demonstrate a dangling DNS CNAME record vulnerability.</p>
-        
-        <p>The domain <span class="highlight">docs.dev.fornax.sciencecloud.nasa.gov</span> was pointing to an unclaimed GitHub Pages repository, allowing unauthorized control over the content served on this specific subdomain.</p>
-        
-        <p>This PoC was created strictly for security research and bug bounty reporting purposes. No sensitive data was accessed or modified during this process.</p>
-
-        <div class="footer">
-            <p>Reported by: <strong>zen0x</strong><br>
-            Date: <span id="date"></span></p>
-        </div>
+<body oncontextmenu="return false" onkeydown="return false" onmousedown="return false" ondragstart="return false" onselectstart="return false" style="-moz-user-select: none; cursor: default;" data-cf-modified-b3061b990fd1c00f681f6cbc=''>
+    
+    <script src="/cdn-cgi/scripts/7d0fa10a/cloudflare-static/rocket-loader.min.js" data-cf-settings='b3061b990fd1c00f681f6cbc-|49' defer></script>
+    
+    <div class='content' style='top: 0; left: 0; right: 0; bottom: 0; height: 50%; margin: auto; position: absolute;'>
+        <center>
+            <style>
+                .wrap-tengah {
+                    display: flex;
+                    justify-content: center;
+                    align-items: center;
+                    width: 2;
+                }
+                .wrap-tengah img {
+                    max-width: 150px;
+                    height: auto;
+                    border-radius: 15px;
+                }
+                .glitch {
+                    font-size: 20px;
+                }
+            </style>
+            
+            <div class="wrap-tengah">
+                
+            </div>
+            
+            <font face='Bubblegum sans' color='red'>
+                Subdomain Takeover <div class="glitch" data-text="unknown">zen0x</div>
+            </font>
+            
+            <br>
+            <font face='Bubblegum sans' color='white'>
+                <br>Vulnerability Detected<br>
+            </font>
+            <br><br>
+            <font color="white">
+                Hello everyone. <br>I am zen0x <br>and I found vulnerabilities<br> subdomain takeover poc by zen0x</br>
+            </font> <br>
+            <font color="red">CyberSec</font>
+            
+            <audio id="sec" autoplay>
+                <source src="https://files.catbox.moe/nth7fz.mp3" type="audio/mpeg">
+                Your browser does not support the audio element.
+            </audio>
+        </center>
     </div>
-
+    
     <script>
-        // Script kecil buat nampilin tanggal otomatis
-        document.getElementById('date').innerText = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+        const a = document.getElementById("sec");
+        document.addEventListener("click", function p() {
+            a.play();
+            document.removeEventListener("click", p);
+        });
+        const b = document.getElementById("playBtn");
+        b && b.addEventListener("click", () => a.paused ? a.play() : a.pause());
     </script>
-
+    
 </body>
-  </html>
+</html>
