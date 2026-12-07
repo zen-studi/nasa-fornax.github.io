@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Security PoC - Subdomain Takeover</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #0f172a;
+            color: #e2e8f0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .container {
+            background-color: #1e293b;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+            max-width: 600px;
+            text-align: center;
+            border-top: 5px solid #ef4444;
+        }
+        h1 {
+            color: #ef4444;
+            margin-bottom: 10px;
+            font-size: 28px;
+        }
+        h2 {
+            color: #f8fafc;
+            font-size: 20px;
+            margin-bottom: 20px;
+        }
+        p {
+            line-height: 1.6;
+            color: #94a3b8;
+            margin-bottom: 15px;
+        }
+        .highlight {
+            color: #38bdf8;
+            font-weight: bold;
+            font-family: monospace;
+            background-color: #0f172a;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+        .footer {
+            margin-top: 30px;
+            font-size: 14px;
+            color: #64748b;
+            border-top: 1px solid #334155;
+            padding-top: 15px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>⚠️ Security Vulnerability</h1>
+        <h2>Subdomain Takeover Proof of Concept</h2>
+        
+        <p>This subdomain has been successfully claimed to demonstrate a dangling DNS CNAME record vulnerability.</p>
+        
+        <p>The domain <span class="highlight">docs.dev.fornax.sciencecloud.nasa.gov</span> was pointing to an unclaimed GitHub Pages repository, allowing unauthorized control over the content served on this specific subdomain.</p>
+        
+        <p>This PoC was created strictly for security research and bug bounty reporting purposes. No sensitive data was accessed or modified during this process.</p>
+
+        <div class="footer">
+            <p>Reported by: <strong>zen0x</strong><br>
+            Date: <span id="date"></span></p>
+        </div>
+    </div>
+
+    <script>
+        // Script kecil buat nampilin tanggal otomatis
+        document.getElementById('date').innerText = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+    </script>
+
+</body>
+  </html>
